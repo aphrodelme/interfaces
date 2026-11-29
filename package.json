@@ -1,0 +1,28 @@
+{
+  "name": "aphrodel-interfaces",
+  "version": "1.0.0",
+  "description": "ABIs and Robinhood Chain addresses of the Aphrodel contracts, as JSON and as const TypeScript.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "abi",
+    "deployments"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "viem": "^2.21.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aphrodelme/interfaces"
+  },
+  "homepage": "https://aphrodel.me"
+}
