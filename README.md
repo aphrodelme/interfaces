@@ -24,6 +24,10 @@ and as `as const` TypeScript for viem and wagmi.
 | DataProviderRegistry | `0x79169053E1126882e40cebe79EAF39520A50fC99` |
 | MerchantSplitterFactory (data providers, 1%) | `0xc2610c4BEDc910BB4724E7fB907b805f14b3d669` |
 | AphUnset | `0x1608B5C6510E07daEC9602A05f79C3fFa924523d` |
+| RewardPool | `0x183c3688ef988Eb3d189eEb6206D0713600Fb9C5` |
+| AphAchievements | `0x67Cf2a78F714dDe5ec7184A71770883bd4F68A1c` |
+| VerifiedAgentVerifier | `0x4F8324571128977f089E75be0b262BB394C25867` |
+| TemplateMarketUsdg (80% creator, 20% treasury) | `0xD1Dc4d984a0A2E81E8FdF7C2420f00594615eea8` |
 
 USDG on Robinhood Chain is `0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168` (6 decimals, EIP-3009).
 
