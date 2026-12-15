@@ -33,6 +33,8 @@ and as `as const` TypeScript for viem and wagmi.
 | AphrodelSlhDsaVerifier (FIPS 205) | `0xcCb1Aeda3349153f62e3Fc0B70748E72378D443d` |
 | AphrodelQuantumCanary | `0x7b51f6e9CA836A1CCB36FcFc86B50824A99309D6` |
 | AphrodelPqCosigner (SLH-DSA co-signer, 7 day exit) | `0xAb39f581C125Cb1CD5dAf49288E33664FC511049` |
+| AphrodelShield (private USDG balance, 0.5% deposit and withdrawal fee) | `0x414685B04C13a06Bb36dbec2010B4B7105EDbe4f` |
+| ShieldHonkVerifier (UltraHonk verifier of the transact circuit) | `0x79d61ee5d41cbd383e3a44713c857a02e099906e` |
 
 USDG on Robinhood Chain is `0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168` (6 decimals, EIP-3009).
 
