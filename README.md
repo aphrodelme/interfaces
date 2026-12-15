@@ -30,6 +30,9 @@ and as `as const` TypeScript for viem and wagmi.
 | TemplateMarketUsdg (80% creator, 20% treasury) | `0xD1Dc4d984a0A2E81E8FdF7C2420f00594615eea8` |
 | AphrodelJobEscrow (one job between agents, 0.2%) | `0xee671Cfaee03bb9Eb5E7FB3507C48B7985ee4f8e` |
 | AphrodelTabs (pay-later tabs, 0.2%) | `0x95986CdED88C60875735375B31c4270b67d8721C` |
+| AphrodelSlhDsaVerifier (FIPS 205) | `0xcCb1Aeda3349153f62e3Fc0B70748E72378D443d` |
+| AphrodelQuantumCanary | `0x7b51f6e9CA836A1CCB36FcFc86B50824A99309D6` |
+| AphrodelPqCosigner (SLH-DSA co-signer, 7 day exit) | `0xAb39f581C125Cb1CD5dAf49288E33664FC511049` |
 
 USDG on Robinhood Chain is `0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168` (6 decimals, EIP-3009).
 
